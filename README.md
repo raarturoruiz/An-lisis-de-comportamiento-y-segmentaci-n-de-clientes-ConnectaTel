@@ -1,36 +1,49 @@
-# Telecom Analysis
+# Análisis de comportamiento y segmentación de clientes | ConnectaTel
+**Customer Behavior & Segmentation Analysis**
 
-Este repositorio contiene el análisis realizado durante el Sprint 7 del caso ConnectaTel.
+## Descripción del proyecto | Project Overview
 
-En el se manejan 3 distintos dataset que incluye 4,000 registros de clientes con valores faltantes, sentinels, outliers y problemas de calidad diseñados para simular datos reales del retail. :contentReference[oaicite:2]{index=2}
+Análisis de datos de una empresa de telecomunicaciones ficticia en Latinoamérica, enfocado en evaluar la calidad de la información, explorar patrones de uso y segmentar clientes según sus características y comportamiento.
 
-## 📂 Contenido del repositorio
+El proyecto forma parte del Sprint 7 de TripleTen.
 
-- `/datasets/plans.csv`
-- `/datasets/users_latam.csv`
-- `/datasets/usage.csv`
-  
-  → Notebook principal con limpieza, EDA, distribuciones, outliers y conclusiones.
+## Objetivos | Objectives
 
-## ▶ Cómo abrir el notebook en Google Colab
+- Identificar inconsistencias y problemas de calidad en los datos.
+- Analizar patrones de consumo y comportamiento de usuarios.
+- Explorar variables relevantes para la segmentación de clientes.
+- Generar información útil para apoyar decisiones comerciales y estrategias de retención.
 
-Haz clic en el siguiente botón:
+## Herramientas | Tools
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Mdb7NGQrdYqMV30UuHZi7PAYxvxzM2zm?usp=sharing)
+- Python
+- Pandas
+- NumPy
+- Análisis exploratorio de datos (EDA)
+- Estadística descriptiva y visualización
 
-O:
+## Análisis realizado | Analysis
 
-1. Abre el archivo `.ipynb` en GitHub
-2. Haz clic en **Open in Colab**
+- Exploración y limpieza de datasets.
+- Identificación de valores nulos, registros inconsistentes y valores atípicos.
+- Análisis de distribuciones y patrones de uso.
+- Segmentación de usuarios por edad y nivel de consumo.
+- Interpretación de resultados y oportunidades de negocio.
 
-## 📘 Cómo reproducir el análisis
+## Hallazgos principales | Key Findings
 
-1. Abre `notebooks/telecom-analysis.ipynb`
-2. Ejecuta las celdas en orden
-3. El notebook carga automáticamente el dataset desde `/data/` o desde un enlace público (según corresponda)
+- Se identificaron problemas de calidad en variables como edad, ciudad, fechas y registros de uso.
+- Se detectaron valores extremos y datos sentinel que requerían tratamiento.
+- Se clasificaron 4,000 usuarios en segmentos de edad y niveles de consumo.
+- El análisis permitió explorar diferencias de comportamiento entre grupos de clientes y posibles oportunidades para estrategias de retención.
 
-## 🧠 Objetivo del análisis
+## Archivos del proyecto | Project Files
 
-- Identificar problemas de calidad de datos
-- Analizar comportamientos, distribuciones y outliers
-- Generar insights para el equipo de Estrategia e Integración de ConnectaTel
+- `telecom_analysis.ipynb` — Notebook principal con el desarrollo del análisis.
+- `plans.csv` — Información de los planes.
+- `users_latam.csv` — Información de los usuarios.
+- `usage.csv` — Registros de uso de los servicios.
+
+## Conclusión | Conclusion
+
+El proyecto demuestra el uso de Python para transformar datos de telecomunicaciones en información estructurada, identificar problemas de calidad y explorar patrones de comportamiento de clientes como base para el análisis de negocio.
